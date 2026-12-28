@@ -2,7 +2,8 @@
 
 Free Configuration Management Database (CMDB) playbook skill: give it to
 Meta Muse, Grok Bot or Claude Code and your agent builds it for you:
-Configuration Item, Configuration Item Type, Department, Location, and more.
+Configuration Item Types, Configuration Items, Departments, Locations, and
+more.
 
 Keep one trusted record of every server, application, database, and the
 connections between them, so changes and incidents can be reasoned about in
@@ -15,22 +16,19 @@ records, rules and permissions are yours.
 ## What you get
 
 A working Configuration Management Database module. The common setup
-includes Configuration item register, Dependency mapping, Import from
-discovery tools, Own details for each class, Tickets linked to configuration
-items, Change requests, Installed software, Product model catalog, Support
-contracts and warranties.
+includes Configuration item register, Dependency mapping, Service mapping,
+Software inventory, Product model catalog, Support contracts, Change
+records.
 
-Common setup entities: Configuration Item, Configuration Item Type,
-Department, Location, Support Team, Configuration Item Relationship,
-Relationship Type, Discovered Item, Discovery Source, Import Run, CI
-Attribute, CI Attribute Value, Linked Ticket, Affected Configuration Item,
-Change Request, Software Installation, Software Product, Vendor, Product
-Model, Contract, Contract Coverage.
+Common setup entities: Configuration Item Types, Configuration Items,
+Departments, Locations, Support Teams, Configuration Item Relationships,
+Relationship Types, Service Components, Services, Software Installations,
+Software Products, Vendors, Product Models, Contracts, Covered Items,
+Changes, Changed Items.
 
-Also available in the questionnaire: Change approvals, Business services,
-Configuration item groups, Several responsible people per item,
-Configuration audits, IP addresses and networks, Certificate tracking,
-Equipment movement history.
+Also available in the questionnaire: Discovery review, Configuration audits,
+Equipment assignments, Software licenses, IP address management, Certificate
+tracking, Equipment disposals, Responsibility assignments.
 
 We recommend a short questionnaire first, so the setup fits your
 company. Or your agent can implement the common setup. If a module

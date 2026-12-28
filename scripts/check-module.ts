@@ -20,7 +20,7 @@ import { spawnSync } from "node:child_process";
 
 const MODULE_NAME = "Configuration Management Database";
 const MODULE_SLUG = "cmdb";
-const KEY_ENTITIES: string[] = ["Configuration Item","Configuration Item Type","Department","Location","Support Team","Configuration Item Relationship","Relationship Type","Discovered Item","Discovery Source","Import Run","CI Attribute","CI Attribute Value","Linked Ticket","Affected Configuration Item","Change Request","Software Installation","Software Product","Vendor","Product Model","Contract","Contract Coverage","Change Approval","Business Service","Service Component","Configuration Item Group","Configuration Item Responsibility","Employee","Audit Finding","Configuration Audit","IP Address","IP Network","Certificate","Certificate Installation","Equipment Movement"];
+const KEY_ENTITIES: string[] = ["Configuration Item Types","Configuration Items","Departments","Locations","Support Teams","Configuration Item Relationships","Relationship Types","Service Components","Services","Software Installations","Software Products","Vendors","Product Models","Contracts","Covered Items","Changes","Changed Items","Discovered Items","Discovery Sources","Audit Items","Configuration Audits","Equipment Assignments","Employees","Software Licenses","IP Addresses","Subnets","VLANs","Certificate Installations","Certificates","Equipment Disposals","Responsibility Assignments"];
 
 type Module = { id: number; module_name: string; module_slug: string };
 type Entity = {
